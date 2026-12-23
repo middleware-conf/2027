@@ -1,10 +1,10 @@
 # Site-wide settings. Restart `jekyll serve` after editing this file.
-title: Middleware 2027
-edition: 28th ACM/IFIP International Middleware Conference
+title: ACM Middleware 2027
+edition: 28th ACM International Middleware Conference
 dates: December 13–17, 2027
 location: Kyoto, Japan
 description: >-
-  Middleware 2027, the 28th ACM/IFIP International Middleware Conference,
+  ACM Middleware 2027, the 28th ACM International Middleware Conference,
   will take place in Kyoto, Japan, December 13–17, 2027.
 contact_email: middleware2027pcchairs@gmail.com
 

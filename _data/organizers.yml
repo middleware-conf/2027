@@ -1,10 +1,12 @@
 # Organizing committee. Roles appear in this order; add new roles as needed.
 # `affiliation` and `url` (personal web page) are optional.
-- role: General Chair
+- role: General Chairs
   people:
     - name: Kazuyuki Shudo
       affiliation: Kyoto University, Japan
       url: https://shudo.net/
+    - name: Naohiro Hayashibara
+      affiliation: Kyoto Sangyo University, Japan
 - role: Program Committee Co-Chairs
   people:
     - name: Klara Nahrstedt
@@ -15,8 +17,9 @@
       url: https://cloudlargescale-uclouvain.github.io/Etienne_Riviere
 - role: Publicity Chairs
   people:
-    - name: Takahiro Hirofuchi
-      affiliation: National Institute of Advanced Industrial Science and Technology (AIST), Japan
+    # Not confirmed yet:
+    # - name: Takahiro Hirofuchi
+    #   affiliation: National Institute of Advanced Industrial Science and Technology (AIST), Japan
     - name: Rafael Pires
       affiliation: EPFL, Switzerland
     - name: Lishan Yang

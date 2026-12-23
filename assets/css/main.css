@@ -119,6 +119,7 @@ table { width: 100%; border-collapse: collapse; margin: .5rem 0 1.25rem; }
 th, td { text-align: left; vertical-align: top; padding: .45rem .5rem; border-bottom: 1px solid var(--rule); }
 .dates th { font-weight: 400; width: 55%; }
 .dates td { font-weight: 600; }
+.passed td { color: var(--muted); font-weight: 400; }
 .note, .affil { color: var(--muted); font-weight: 400; }
 @media (min-width: 45rem) { .columns { columns: 2; column-gap: 3rem; } .columns li { break-inside: avoid; } }
 

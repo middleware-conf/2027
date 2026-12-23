@@ -1,0 +1,6 @@
+{%- assign passed = false -%}
+{%- if include.d.last_day -%}
+  {%- assign last = include.d.last_day | date: "%Y%m%d" | plus: 0 -%}
+  {%- if last < include.today %}{% assign passed = true %}{% endif -%}
+{%- endif %}
+<tr{% if passed %} class="passed"{% endif %}><th scope="row">{{ include.d.event }}</th><td>{% if passed %}<span class="visually-hidden">Passed: </span><s>{{ include.d.date }}</s>{% else %}{{ include.d.date }}{% endif %}{% if include.d.note %} <span class="note">({{ include.d.note }})</span>{% endif %}</td></tr>

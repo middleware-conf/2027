@@ -1,8 +1,10 @@
 {%- comment -%}
   Deadline tables, from _data/dates.yml.
+  Dates whose last_day is over everywhere on Earth (UTC-12) are struck through.
   level: heading level (default 2). compact: omit submission site links.
 {%- endcomment -%}
 {%- assign level = include.level | default: 2 -%}
+{%- assign today = site.time | date: "%s" | minus: 43200 | date: "%Y%m%d" | plus: 0 -%}
 {%- if site.data.dates.timezone_note != "" %}
 <p>{{ site.data.dates.timezone_note }}</p>
 {%- endif %}
@@ -16,19 +18,21 @@
   <thead class="visually-hidden"><tr><th scope="col">Event</th><th scope="col">Date</th></tr></thead>
   <tbody>
     {%- for d in cycle.deadlines %}
-    <tr><th scope="row">{{ d.event }}</th><td>{{ d.date }}{% if d.note %} <span class="note">({{ d.note }})</span>{% endif %}</td></tr>
+    {% include date_row.html d=d today=today %}
     {%- endfor %}
   </tbody>
 </table>
 {%- endfor %}
-{%- if site.data.dates.other_tracks.size > 0 %}
+{%- if site.data.dates.other_tracks.size == 0 %}
+<p>Deadlines for the other tracks will be announced later.</p>
+{%- else %}
 <h{{ level }} id="other-tracks">Other tracks</h{{ level }}>
 <table class="dates">
   <caption class="visually-hidden">Deadlines, other tracks</caption>
   <thead class="visually-hidden"><tr><th scope="col">Event</th><th scope="col">Date</th></tr></thead>
   <tbody>
     {%- for d in site.data.dates.other_tracks %}
-    <tr><th scope="row">{{ d.event }}</th><td>{{ d.date }}{% if d.note %} <span class="note">({{ d.note }})</span>{% endif %}</td></tr>
+    {% include date_row.html d=d today=today %}
     {%- endfor %}
   </tbody>
 </table>

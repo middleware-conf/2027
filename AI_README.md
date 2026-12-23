@@ -2,14 +2,16 @@
 
 Read this before adding or changing content. `README.md` shows file formats and examples.
 
+The conference is **ACM Middleware 2027**. Always use that name. It is not an IFIP conference.
+
 ## Principles
 
 1. Static Jekyll 4 site. No JavaScript, external fonts, trackers, embeds or CSS frameworks. No new plugins or gems without being asked.
 2. Content lives in Markdown (pages) and `_data/*.yml` (repeated or structured facts). Don't write content into `_layouts/` or repeat markup across pages.
 3. One source per fact:
-   - deadlines: `_data/dates.yml`, shown with `{% include dates.html %}`
+   - deadlines: `_data/dates.yml`, shown with `{% include dates.html %}`. Set `date` and `last_day` together; track names say which track they belong to
    - people: `_data/organizers.yml`, shown with `{% include people.html role="..." %}`; committee: `_data/pc_members.yml`
-   - topics: `_includes/topics.md`
+   - topics of interest: `call-for-papers.md` only; the home page stays short and links to the calls
    - conference name, dates, place, contact: `_config.yml`, used as `{{ site.dates }}` etc.
    Deadlines are also mentioned in running text in `call-for-papers.md` and `program/accepted-papers.md`; check them when dates change.
 4. Never invent facts (names, affiliations, dates, fees, venues, sponsors, links). If information is missing, keep the "will be published here later" text or ask. Never copy facts from the 2026 site as if they applied to 2027.

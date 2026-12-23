@@ -1,6 +1,6 @@
 ---
 title: "Call for research papers"
-description: Call for papers for Middleware 2027, the 28th ACM/IFIP International Middleware Conference, Kyoto, Japan, December 13–17, 2027.
+description: Call for papers for ACM Middleware 2027, the 28th ACM International Middleware Conference, Kyoto, Japan, December 13–17, 2027.
 permalink: /call-for-papers/
 ---
 **Kyoto, Japan, December 13–17, 2027**
@@ -12,9 +12,46 @@ The annual ACM Middleware conference is a major forum for discussing innovations
 
 ## Topics of Interest
 
-The Middleware 2027 edition seeks original research paper submissions on a diverse range of topics, particularly those identifying new research directions. The topics of interest for the conference include, but are not limited to:
+The ACM Middleware 2027 edition seeks original research paper submissions on a diverse range of topics, particularly those identifying new research directions. The topics of interest for the conference include, but are not limited to:
 
-{% include topics.md %}
+**Middleware Applications**
+
+- Middleware for cyber-physical systems, robotics, and autonomous systems
+- Middleware for real-time systems
+- Middleware support for security and privacy
+- Middleware for AI and machine learning
+- Middleware for LLM serving and inference systems
+- Middleware for agentic AI systems
+- Middleware techniques for Internet of Things and smart environments
+- Middleware for sustainable computing
+- Decentralized and local-first systems
+- Middleware for quantum computing
+
+**Middleware Systems**
+
+- Fault tolerance and consistency
+- Confidential computing and trusted execution
+- Distributed ledgers and blockchains
+- Event-based, publish/subscribe, streaming, and peer-to-peer systems
+- Serverless computing and workflow engines
+- Data-intensive systems (big data)
+- Edge and Fog Computing
+- Data centers and resource management (scheduling, provisioning, disaggregation)
+- Middleware for accelerators and GPU cluster management
+- Networking, network function virtualization, and software-defined networking
+- Virtualization and emerging isolation techniques
+- Mobile and pervasive systems and services
+- Energy, power, and carbon-aware techniques
+- Emerging hardware technologies
+
+**Middleware Design Principles and Programming Models**
+
+- Programming abstractions and paradigms for middleware
+- Reconfigurable, adaptable, and reflective middleware
+- Testing and verification of distributed middleware
+- AI/ML for middleware design, implementation, and verification
+- Critical reviews of middleware paradigms, e.g., object models, aspect orientation
+- Methodologies and tools for middleware systems design, implementation, verification, and evaluation
 The conference seeks original papers of three complementary types:
 
 **Research Papers:** These papers report original research on the above topics and will be evaluated on the problem's significance, the solution's novelty, advancement beyond prior work, sufficient supporting evidence, and presentation clarity.
@@ -25,7 +62,7 @@ The conference seeks original papers of three complementary types:
 
 ## Contact
 
-The Middleware 2027 PC co-chairs are:
+The ACM Middleware 2027 PC co-chairs are:
 
 - Klara Nahrstedt, University of Illinois, Urbana-Champaign, USA
 - Etienne Rivière, UCLouvain, Belgium
@@ -34,13 +71,13 @@ They can be contacted at [middleware2027pcchairs@gmail.com](mailto:middleware202
 
 ## Important Dates, Deadlines, and Conditions
 
-Middleware 2027 will have two submission deadlines, and we are offering revision decisions for a limited set of papers deemed promising but not yet complete. A more detailed explanation of the submission model is provided below.
+ACM Middleware 2027 will have two submission deadlines, and we are offering revision decisions for a limited set of papers deemed promising but not yet complete. A more detailed explanation of the submission model is provided below.
 
 {% include dates.html level=3 compact=true %}
 
 ## Paper Decision and Resubmission/Revision Guidelines
 
-The papers submitted to Middleware 2027 will receive one of the following decisions: (1) **accept**, (2) **minor revision** (one-shot revision), (3) **major revision** (resubmissions allowed to the next cycle), or (4) **reject** (ineligible for resubmission up to a year).
+The papers submitted to ACM Middleware 2027 will receive one of the following decisions: (1) **accept**, (2) **minor revision** (one-shot revision), (3) **major revision** (resubmissions allowed to the next cycle), or (4) **reject** (ineligible for resubmission up to a year).
 
 Only papers of the research and experimentation/deployment types will be eligible for the minor revision and the major revision decisions. Big ideas papers are not eligible for revision.
 
@@ -53,7 +90,7 @@ The guidelines for the various decision categories are as follows:
 - **Major Revision:** Papers in this category are considered promising but need additional work (e.g., new implementations, experiments, proofs, etc.). Authors may choose to revise and resubmit such papers to the following cycle of Middleware (Summer cycle for papers submitted in the Winter cycle, or Winter cycle of Middleware 2028 if submitted in the Summer cycle), with appropriate revisions. The revision and second review of papers in this category will be based on a list of “revision tasks” clearly specified by the original reviewers and conveyed to the authors upon notification. A revised paper will be accepted to Middleware if it satisfactorily fulfills the revision tasks. This review will be conducted, to the extent possible, by the same reviewers as the original review. A paper may undergo at most one major revision.
 - **Reject:** Papers in this category cannot be submitted to Middleware until a full year has passed.
 
-Authors of accepted papers must ensure their papers are presented at the conference in accordance with the conference participation policy. **ACM reserves the right to exclude a paper from proceedings** and distribution (i.e., remove it from the ACM Digital Library) after the conference if none of the authors attends to present their paper. Middleware 2027 will be an in-person event with no hybrid participation option.
+Authors of accepted papers must ensure their papers are presented at the conference in accordance with the conference participation policy. **ACM reserves the right to exclude a paper from proceedings** and distribution (i.e., remove it from the ACM Digital Library) after the conference if none of the authors attends to present their paper. ACM Middleware 2027 will be an in-person event with no hybrid participation option.
 
 ## Submission Guidelines
 
@@ -70,9 +107,9 @@ Please submit papers to:
 - <https://middleware2027r1.hotcrp.com/> (Winter cycle)
 - <https://middleware2027r2.hotcrp.com/> (Summer cycle)
 
-A paper submitted to ACM Middleware 2027 cannot be under review for any other conference or journal during the entire time it is considered for Middleware 2027, and it must be substantially different from any previously published work.
+A paper submitted to ACM Middleware 2027 cannot be under review for any other conference or journal during the entire time it is considered for ACM Middleware 2027, and it must be substantially different from any previously published work.
 
-The Middleware 2027 conference proceedings will be published in the ACM Digital Library. The official publication date will be when the proceedings are made available in the ACM Digital Library. Note that the official publication date may affect the deadline for any patent filings related to published work. A list of papers accepted from the 1st cycle review process (Winter submission) will be posted on the ACM Middleware 2027 website in May 2027. In October, when the full program is available, paper titles and abstracts will be posted for all accepted papers from the Winter and Summer deadlines.
+The ACM Middleware 2027 conference proceedings will be published in the ACM Digital Library. The official publication date will be when the proceedings are made available in the ACM Digital Library. Note that the official publication date may affect the deadline for any patent filings related to published work. A list of papers accepted from the 1st cycle review process (Winter submission) will be posted on the ACM Middleware 2027 website in May 2027. In October, when the full program is available, paper titles and abstracts will be posted for all accepted papers from the Winter and Summer deadlines.
 
 **Note to Authors:** By submitting your article for distribution in this Special Interest Group publication, you now grant to ACM the following non-exclusive, perpetual, worldwide rights:
 
@@ -91,7 +128,7 @@ Authors should consider the ethical implications and broader societal effects of
 
 ## [New] Policy on the Use of Generative AI and LLMs
 
-Middleware 2027 follows the [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship) regarding the use of generative AI tools. Authors and reviewers must follow these guidelines when using Large Language Models (LLMs) and other generative AI tools (e.g., ChatGPT, Claude, Copilot).
+ACM Middleware 2027 follows the [ACM Policy on Authorship](https://www.acm.org/publications/policies/new-acm-policy-on-authorship) regarding the use of generative AI tools. Authors and reviewers must follow these guidelines when using Large Language Models (LLMs) and other generative AI tools (e.g., ChatGPT, Claude, Copilot).
 
 **Guidelines for authors:** Generative AI may assist in preparing submissions, but authors remain fully responsible for the accuracy, originality, and integrity of the work and must review all AI-assisted text, figures, code, data, and citations as critically as their own; AI tools cannot be authors. Hallucinated citations, fabricated or falsified data or results, and other invented claims may lead to desk rejection, are treated as research misconduct, and in serious cases may be reported to authors' institutions or ACM bodies, with sanctions up to submission bans and retractions. All uses of generative AI and LLMs must be disclosed. Minor editorial help (grammar, spelling, light polishing) needs only a brief Acknowledgements note. When AI generated or substantially rewrote substantive content, a dedicated "Generative AI Usage" section, placed after the 12-page main content and bibliography, must name the tools, identify the affected parts, and explain how the output was validated.
 
@@ -113,7 +150,7 @@ Despite the anonymity requirements, authors should still include all relevant wo
 
 Adding a link to research artifacts is encouraged but not mandatory. Authors who opt to do so should use anonymization tools (e.g., Anonymous GitHub) and be careful not to leave any element allowing their identification.
 
-Middleware 2027 adopts a flexible policy regarding preprints and sharing of results. While a paper is under review for the conference, authors may choose to present their work in non-public events (e.g., department seminar but not at an open workshop), post a preprint of the paper to an archival repository such as arXiv, or disclose security vulnerabilities to vendors. Authors should refrain from widely advertising their results, and should use a different name for the submission (in particular for acronyms or systems’ names) than what might be posted online. In return, reviewers will be instructed not to actively look for the identity of authors.
+ACM Middleware 2027 adopts a flexible policy regarding preprints and sharing of results. While a paper is under review for the conference, authors may choose to present their work in non-public events (e.g., department seminar but not at an open workshop), post a preprint of the paper to an archival repository such as arXiv, or disclose security vulnerabilities to vendors. Authors should refrain from widely advertising their results, and should use a different name for the submission (in particular for acronyms or systems’ names) than what might be posted online. In return, reviewers will be instructed not to actively look for the identity of authors.
 
 ## Software and Data Artifact Availability for Accepted Papers
 

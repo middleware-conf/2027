@@ -1,4 +1,4 @@
-# Middleware 2027 website
+# ACM Middleware 2027 website
 
 Live at https://middleware-conf.github.io/2027/
 
@@ -10,7 +10,6 @@ the website is generated from them. Pushing to the `main` branch publishes it.
 | To change…                        | Edit                                    |
 | --------------------------------- | --------------------------------------- |
 | Home page text                    | `index.md`                              |
-| Topics of interest                | `_includes/topics.md`                   |
 | Research call for papers          | `call-for-papers.md`                    |
 | Other calls                       | `calls/`                                |
 | Venue, visa, accommodation        | `attend/`                               |
@@ -52,8 +51,13 @@ Most visitors need a passport valid for the whole stay.
 In `_data/dates.yml`. All pages showing dates update together.
 
 ```yaml
-- { event: Full paper submission, date: "June 11, 2027", note: extended }
+- { event: Full paper submission, date: "June 11, 2027", last_day: 2027-06-11, note: extended }
 ```
+
+`date` is the text shown, and `last_day` is used to strike the date through once
+it has passed. The published site is rebuilt every day for this. GitHub pauses
+that daily rebuild after 60 days without changes to the repository; re-enable it
+in the **Actions** tab.
 
 ### Add a chair
 
@@ -122,7 +126,9 @@ deployment → Source → GitHub Actions**.
 
 ## History
 
+- **December 2026** — Passed deadlines are struck through, shorter home page,
+  conference named ACM Middleware 2027.
 - **December 2026** — Moved to a new Jekyll 4 structure following the layout of
   the Middleware 2026 website: menu, pages for all sections, data files,
   accessibility improvements, and this documentation.
-- **Autumn 2026** — First Middleware 2027 site: home page and call for papers.
+- **Autumn 2026** — First ACM Middleware 2027 site: home page and call for papers.
