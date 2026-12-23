@@ -8,10 +8,8 @@ description: >-
   will take place in Kyoto, Japan, December 13–17, 2027.
 contact_email: middleware2027pcchairs@gmail.com
 
-# Banner shown on the home page. Delete the text (notice: "") to hide it.
-notice: >-
-  This site will be replaced by a more complete site after the Winter
-  submission deadline and the Middleware 2026 conference.
+# Banner shown on the home page. Write a sentence between the quotes to show it.
+notice: ""
 
 # Optional photo behind the home page title, e.g. /assets/img/kyoto.jpg
 hero_image: ""
