@@ -1,0 +1,35 @@
+{%- comment -%}
+  Deadline tables, from _data/dates.yml.
+  level: heading level (default 2). compact: omit submission site links.
+{%- endcomment -%}
+{%- assign level = include.level | default: 2 -%}
+{%- if site.data.dates.timezone_note != "" %}
+<p>{{ site.data.dates.timezone_note }}</p>
+{%- endif %}
+{%- for cycle in site.data.dates.cycles %}
+<h{{ level }} id="{{ cycle.name | slugify }}">{{ cycle.name }}</h{{ level }}>
+{%- if cycle.submission_site and include.compact != true %}
+<p>Submission site: <a href="{{ cycle.submission_site }}">{{ cycle.submission_site | split: '://' | last | split: '/' | first }}</a></p>
+{%- endif %}
+<table class="dates">
+  <caption class="visually-hidden">Deadlines, {{ cycle.name }}</caption>
+  <thead class="visually-hidden"><tr><th scope="col">Event</th><th scope="col">Date</th></tr></thead>
+  <tbody>
+    {%- for d in cycle.deadlines %}
+    <tr><th scope="row">{{ d.event }}</th><td>{{ d.date }}{% if d.note %} <span class="note">({{ d.note }})</span>{% endif %}</td></tr>
+    {%- endfor %}
+  </tbody>
+</table>
+{%- endfor %}
+{%- if site.data.dates.other_tracks.size > 0 %}
+<h{{ level }} id="other-tracks">Other tracks</h{{ level }}>
+<table class="dates">
+  <caption class="visually-hidden">Deadlines, other tracks</caption>
+  <thead class="visually-hidden"><tr><th scope="col">Event</th><th scope="col">Date</th></tr></thead>
+  <tbody>
+    {%- for d in site.data.dates.other_tracks %}
+    <tr><th scope="row">{{ d.event }}</th><td>{{ d.date }}{% if d.note %} <span class="note">({{ d.note }})</span>{% endif %}</td></tr>
+    {%- endfor %}
+  </tbody>
+</table>
+{%- endif %}

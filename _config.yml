@@ -1,5 +1,4 @@
-# Site-wide settings for the Middleware 2027 website.
-# Most day-to-day edits happen in _data/ (dates, organizers), not here.
+# Site-wide settings. Restart `jekyll serve` after editing this file.
 title: Middleware 2027
 edition: 28th ACM/IFIP International Middleware Conference
 dates: December 13–17, 2027
@@ -7,13 +6,36 @@ location: Kyoto, Japan
 description: >-
   Middleware 2027, the 28th ACM/IFIP International Middleware Conference,
   will take place in Kyoto, Japan, December 13–17, 2027.
+contact_email: middleware2027pcchairs@gmail.com
+
+# Banner shown on the home page. Delete the text (notice: "") to hide it.
+notice: >-
+  This site will be replaced by a more complete site after the Winter
+  submission deadline and the Middleware 2026 conference.
+
+# Optional photo behind the home page title, e.g. /assets/img/kyoto.jpg
+hero_image: ""
+
 url: https://middleware-conf.github.io
 baseurl: /2027
 lang: en
+permalink: pretty
 
+collections:
+  keynotes:
+    output: true
+    permalink: /program/keynotes/:name/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: keynotes }
+    values: { layout: keynote }
 
 exclude:
   - README.md
+  - AI_README.md
   - Gemfile
   - Gemfile.lock
+  - local_host.sh
   - vendor/

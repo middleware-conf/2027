@@ -2,24 +2,127 @@
 
 Live at https://middleware-conf.github.io/2027/
 
-A small Jekyll site, built automatically by GitHub Pages on every push to `main`.
+The site is built with [Jekyll](https://jekyllrb.com/). You edit text files, and
+the website is generated from them. Pushing to the `main` branch publishes it.
 
-## Common edits
+## What to edit
 
-| To change… | Edit |
-| --- | --- |
-| Deadlines | `_data/dates.yml` |
-| Chairs and committee members | `_data/organizers.yml` |
-| Conference dates and location | `_config.yml` |
-| Home page text | `index.md` |
-| Look and feel | `assets/css/main.css` |
+| To change…                        | Edit                                    |
+| --------------------------------- | --------------------------------------- |
+| Home page text                    | `index.md`                              |
+| Topics of interest                | `_includes/topics.md`                   |
+| Research call for papers          | `call-for-papers.md`                    |
+| Other calls                       | `calls/`                                |
+| Venue, visa, accommodation        | `attend/`                               |
+| Program, accepted papers, awards  | `program/`                              |
+| Registration                      | `registration/`                         |
+| Deadlines                         | `_data/dates.yml`                       |
+| Chairs                            | `_data/organizers.yml`                  |
+| Program committee members         | `_data/pc_members.yml`                  |
+| Sponsors                          | `_data/sponsors.yml`                    |
+| Menu                              | `_data/navigation.yml`                  |
+| Name, dates, place, banner, photo | `_config.yml`                           |
+| Colours and layout                | `assets/css/main.css`                   |
 
-To add a page, create `something.md` with a `layout: default` and `title:`
-front matter block, and link to it from `index.md`.
+You can edit any of these directly on GitHub (pencil icon). Propose your change
+as a pull request: it is built automatically to check that nothing is broken.
 
-## Preview locally
+## Examples
 
-    bundle install
-    bundle exec jekyll serve --baseurl /2027
+### Write text
 
-then open http://localhost:4000/2027/.
+Pages are written in [Markdown](https://www.markdownguide.org/basic-syntax/).
+Keep the lines between the two `---` at the top of each file.
+
+```markdown
+---
+title: Visa information
+---
+
+Most visitors need a passport valid for the whole stay.
+
+## Invitation letters
+
+- Ask for a letter after you register.
+- See the [official visa website](https://www.mofa.go.jp/j_info/visit/visa/).
+```
+
+### Change a deadline
+
+In `_data/dates.yml`. All pages showing dates update together.
+
+```yaml
+- { event: Full paper submission, date: "June 11, 2027", note: extended }
+```
+
+### Add a chair
+
+In `_data/organizers.yml`. Spaces at the start of lines matter.
+
+```yaml
+- role: Workshop Chairs
+  people:
+    - name: Ada Lovelace
+      affiliation: Example University, UK
+      url: https://example.org/   # optional
+```
+
+### Add a page
+
+1. Copy `_templates/page.md` to, for example, `attend/travel.md`, and edit it.
+2. Add it to the menu in `_data/navigation.yml`:
+
+```yaml
+    - { title: Travel, url: /attend/travel/ }
+```
+
+The address of a page is its file path: `attend/travel.md` is `/attend/travel/`.
+
+### Add a keynote
+
+Copy `_templates/keynote.md` to `_keynotes/keynote-1.md` and edit it. It appears
+on the Keynotes page automatically.
+
+### Add a sponsor
+
+Put the logo in `assets/img/sponsors/`, then in `_data/sponsors.yml` replace
+`[]` with:
+
+```yaml
+- name: Example Corp
+  logo: /assets/img/sponsors/example.png
+  url: https://example.com/
+```
+
+## Keep it accessible
+
+- Start headings in a page with `##`, and don't skip levels.
+- Describe every image: `![Map of the campus]({{ '/assets/img/map.png' | relative_url }})`.
+- Write links that make sense on their own ("registration form", not "here").
+- Link to other pages of the site like this:
+  `[venue]({{ '/attend/venue/' | relative_url }})`.
+- Don't put text only inside images or PDF files.
+
+## Preview on your computer (optional)
+
+You need [Ruby](https://www.ruby-lang.org/) 3.1 or later.
+
+```sh
+bundle install
+bundle exec jekyll serve
+```
+
+Then open http://localhost:4000/2027/.
+
+## Publishing (maintainers)
+
+The workflow in `.github/workflows/pages.yml` builds and publishes the site.
+Once, before the first deployment: repository **Settings → Pages → Build and
+deployment → Source → GitHub Actions**.
+
+## History
+
+- **December 2026** — Moved to a new Jekyll 4 structure following the layout of
+  the Middleware 2026 website: menu, pages for all sections, data files,
+  accessibility improvements, and this documentation.
+- **Autumn 2026** — First Middleware 2027 site: home page and call for papers.

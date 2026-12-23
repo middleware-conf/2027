@@ -1,0 +1,27 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+    <nav aria-label="Main">
+      <ul class="menu">
+        {%- for item in site.data.navigation %}
+        <li>
+          {%- if item.children %}
+          {%- assign here = false %}
+          {%- for child in item.children %}{% if child.url == page.url %}{% assign here = true %}{% endif %}{% endfor %}
+          <details name="menu">
+            <summary{% if here %} class="current"{% endif %}>{{ item.title }}</summary>
+            <ul>
+              {%- for child in item.children %}
+              <li><a href="{{ child.url | relative_url }}"{% if child.url == page.url %} aria-current="page"{% endif %}>{{ child.title }}</a></li>
+              {%- endfor %}
+            </ul>
+          </details>
+          {%- else %}
+          <a href="{{ item.url | relative_url }}"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          {%- endif %}
+        </li>
+        {%- endfor %}
+      </ul>
+    </nav>
+  </div>
+</header>

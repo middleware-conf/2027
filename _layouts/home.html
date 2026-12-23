@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<div class="hero"{% if site.hero_image != "" %} style="background-image: linear-gradient(rgb(20 10 30 / .72), rgb(20 10 30 / .72)), url('{{ site.hero_image | relative_url }}')"{% endif %}>
+  <div class="container">
+    <h1>{{ site.title }}</h1>
+    <p class="hero-edition">{{ site.edition }}</p>
+    <p class="hero-where"><strong>{{ site.dates }}</strong><br>{{ site.location }}</p>
+    <p><a class="button" href="{{ '/call-for-papers/' | relative_url }}">Call for papers</a></p>
+  </div>
+</div>
+
+<div class="container home-columns">
+  <div class="prose">
+    {%- if site.notice != "" %}
+    <p class="notice">{{ site.notice }}</p>
+    {%- endif %}
+    {{ content }}
+  </div>
+
+  <aside class="sidebar prose" aria-labelledby="sidebar-title">
+    <h2 id="sidebar-title">Important dates</h2>
+    {% include dates.html level=3 compact=true %}
+    <p><a href="{{ '/attend/important-dates/' | relative_url }}">All important dates</a></p>
+  </aside>
+</div>
+
+{% include sponsors.html %}

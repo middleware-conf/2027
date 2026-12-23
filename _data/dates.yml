@@ -1,18 +1,29 @@
-# Submission cycles shown on the home page. Add or edit rows here.
-# `submission_site` is optional; it is linked under the cycle heading.
-- cycle: First submission — Winter cycle
-  submission_site: https://middleware2027r1.hotcrp.com/
-  deadlines:
-    - event: Paper abstract registration
-      date: November 27, 2026
-    - event: Full paper submission
-      date: December 4, 2026
-      note: firm deadline
-- cycle: Second submission — Summer cycle
-  submission_site: https://middleware2027r2.hotcrp.com/
-  deadlines:
-    - event: Paper abstract registration
-      date: May 28, 2027
-    - event: Full paper submission
-      date: June 4, 2027
-      note: firm deadline
+# All deadlines. Used by the home page, the Important dates page and the call for papers.
+# Optional time zone sentence shown above the tables, e.g.
+#   timezone_note: All deadlines are Anywhere on Earth (AoE).
+timezone_note: ""
+
+cycles:
+  - name: First cycle — Winter
+    submission_site: https://middleware2027r1.hotcrp.com/
+    deadlines:
+      - { event: Paper abstract registration, date: "November 27, 2026" }
+      - { event: Full paper submission, date: "December 4, 2026", note: firm deadline }
+      - { event: Early rejection notification, date: "February 2, 2027" }
+      - { event: Rebuttal, date: "March 3–7, 2027" }
+      - { event: Notification to authors, date: "March 29, 2027" }
+      - { event: Camera-ready copy due, date: "May 7, 2027" }
+  - name: Second cycle — Summer
+    submission_site: https://middleware2027r2.hotcrp.com/
+    deadlines:
+      - { event: Paper abstract registration, date: "May 28, 2027" }
+      - { event: Full paper submission, date: "June 4, 2027", note: firm deadline }
+      - { event: Early rejection notification, date: "July 13, 2027" }
+      - { event: Rebuttal, date: "August 18–22, 2027" }
+      - { event: Notification to authors, date: "September 13, 2027" }
+      - { event: Camera-ready copy due, date: "October 15, 2027" }
+
+# Workshops, tutorials, posters, etc. Example:
+#   other_tracks:
+#     - { event: Workshop proposal submission, date: "May 21, 2027" }
+other_tracks: []

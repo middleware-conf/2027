@@ -1,0 +1,7 @@
+{%- comment -%} People holding one role in _data/organizers.yml. Usage: include people.html role="General Chair" {%- endcomment -%}
+{%- assign group = site.data.organizers | where: "role", include.role | first %}
+<ul class="people">
+  {%- for p in group.people %}
+  <li>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}{% if p.affiliation %}, <span class="affil">{{ p.affiliation }}</span>{% endif %}</li>
+  {%- endfor %}
+</ul>

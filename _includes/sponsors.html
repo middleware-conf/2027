@@ -1,0 +1,10 @@
+{%- if site.data.sponsors.size > 0 %}
+<section class="container sponsors" aria-labelledby="sponsors-title">
+  <h2 id="sponsors-title">Sponsors</h2>
+  <ul>
+    {%- for s in site.data.sponsors %}
+    <li><a href="{{ s.url }}"><img src="{{ s.logo | relative_url }}" alt="{{ s.name | escape }}"></a></li>
+    {%- endfor %}
+  </ul>
+</section>
+{%- endif %}

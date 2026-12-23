@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<article class="container prose">
+  <p class="kicker">Keynote</p>
+  <h1>{{ page.title }}</h1>
+  <p><strong>{{ page.speaker }}</strong>{% if page.affiliation %}, {{ page.affiliation }}{% endif %}</p>
+  {%- if page.photo %}
+  <img class="portrait" src="{{ page.photo | relative_url }}" alt="Portrait of {{ page.speaker | escape }}">
+  {%- endif %}
+  {{ content }}
+</article>

@@ -1,0 +1,36 @@
+# The menu. An entry has either a `url` or a list of `children` (a drop-down).
+# Remove a line to hide a page from the menu (the page itself stays online).
+- title: Home
+  url: /
+- title: Calls
+  children:
+    - { title: Research papers, url: /call-for-papers/ }
+    - { title: Industry papers, url: /calls/call-for-industry-papers/ }
+    - { title: Workshops, url: /calls/call-for-workshops/ }
+    - { title: Tutorials, url: /calls/call-for-tutorials/ }
+    - { title: Doctoral symposium, url: /calls/call-for-doctoral-symposium/ }
+    - { title: Demos and posters, url: /calls/call-for-demos-and-posters/ }
+    - { title: Artifacts, url: /calls/call-for-artifacts/ }
+- title: Committees
+  children:
+    - { title: Organizing committee, url: /committee/organizing-committee/ }
+    - { title: Program committee, url: /committee/program-committee/ }
+- title: Attend
+  children:
+    - { title: Important dates, url: /attend/important-dates/ }
+    - { title: Workshops, url: /attend/workshops/ }
+    - { title: Venue, url: /attend/venue/ }
+    - { title: Accommodation, url: /attend/accommodation/ }
+    - { title: Visa, url: /attend/visa/ }
+- title: Program
+  children:
+    - { title: Accepted papers, url: /program/accepted-papers/ }
+    - { title: Full program, url: /program/full-program/ }
+    - { title: Keynotes, url: /program/keynotes/ }
+    - { title: Awards, url: /program/awards/ }
+- title: Registration
+  children:
+    - { title: Conference registration, url: /registration/conference-registration/ }
+    - { title: Camera-ready instructions, url: /registration/camera-ready/ }
+- title: Sponsorship
+  url: /sponsorship/
