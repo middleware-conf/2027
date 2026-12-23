@@ -105,14 +105,14 @@ Put the logo in `assets/img/sponsors/`, then in `_data/sponsors.yml` replace
 
 ## Preview on your computer (optional)
 
-You need [Ruby](https://www.ruby-lang.org/) 3.1 or later.
+| System          | Run                                           |
+| --------------- | --------------------------------------------- |
+| macOS and Linux | `./local_serve.sh`                            |
+| Windows         | `local_serve.bat` (or double-click the file)  |
 
-```sh
-bundle install
-bundle exec jekyll serve
-```
-
-Then open http://localhost:4000/2027/.
+The script installs Jekyll the first time, then opens the site in your browser
+(http://localhost:4000/2027/). It tells you what to install if Ruby is missing.
+Press Ctrl+C to stop.
 
 ## Publishing (maintainers)
 
