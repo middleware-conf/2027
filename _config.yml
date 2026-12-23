@@ -37,7 +37,6 @@ exclude:
   - AI_README.md
   - Gemfile
   - Gemfile.lock
-  - local_host.sh
   - local_serve.sh
   - local_serve.bat
   - vendor/
