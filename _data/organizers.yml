@@ -16,11 +16,24 @@
     - name: Etienne Rivière
       affiliation: UCLouvain, Belgium
       url: https://cloudlargescale-uclouvain.github.io/Etienne_Riviere
+- role: Workshop Chairs
+  people:
+    - name: Kenji Kono
+      affiliation: Keio University, Japan
+    - name: Paweł T. Wojciechowski
+      affiliation: Poznan University of Technology, Poland
+- role: Doctoral Symposium Chair
+  people:
+    - name: Hiroshi Yamada
+      affiliation: Tokyo University of Agriculture and Technology (TUAT), Japan
+- role: Publication Chair
+  people:
+    - name: Kenichi Kourai
+      affiliation: Kyushu Institute of Technology, Japan
 - role: Publicity Chairs
   people:
-    # Not confirmed yet:
-    # - name: Takahiro Hirofuchi
-    #   affiliation: National Institute of Advanced Industrial Science and Technology (AIST), Japan
+    - name: Masato Oguchi
+      affiliation: Ochanomizu University, Japan
     - name: Rafael Pires
       affiliation: EPFL, Switzerland
     - name: Lishan Yang
